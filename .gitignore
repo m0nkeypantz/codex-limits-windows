@@ -1,0 +1,24 @@
+# .NET build output
+bin/
+obj/
+
+# Local packaging and generated protocol files
+package-modern-ui/
+work/
+
+# Locally published executable (build with build.ps1)
+/Codex Limits.exe
+
+# IDE and user-specific files
+.vs/
+.vscode/
+*.user
+*.suo
+*.pdb
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+
+# Diagnostic-only generated preview
+/assets/embedded-app-icon-preview.png
