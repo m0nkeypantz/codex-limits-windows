@@ -4,6 +4,8 @@ A Windows system-tray adaptation of [thrr87/codex-limits](https://github.com/thr
 
 This is an independent, unofficial project and is not affiliated with or endorsed by OpenAI.
 
+![Codex Limits analytics dashboard](assets/codex-limits-screenshot.png)
+
 ## Requirements
 
 - Windows 10 or 11
